@@ -1,0 +1,215 @@
+
+/* =================================
+   BiT STUDENT ID MAKER
+   COMPLETE UNIVERSITY STYLE CSS
+================================= */
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #1e293b;
+    padding: 20px;
+}
+
+/* 2. MAIN CONTAINER */
+
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+h1 {
+    text-align: center;
+    color: #123b67;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/* 3. FORM DESIGN */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #123b67;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background: #ffffff;
+}
+
+input:focus {
+    outline: none;
+    border-color: #123b67;
+    box-shadow: 0 0 4px rgba(18, 59, 103, 0.3);
+}
+
+/* 4. BUTTON DESIGN */
+
+button {
+    padding: 13px;
+    background: #123b67;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0b2949;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* 5. ID CARD DESIGN */
+
+.id-card {
+    background: #ffffff;
+    border: 2px solid #123b67;
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 420px;
+    width: 100%;
+    padding: 0;
+    margin: 30px auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* 6. CARD HEADER */
+
+.card-header {
+    background: #123b67;
+    color: #ffffff;
+    padding: 20px 12px;
+    text-align: center;
+    border-bottom: 4px solid #d4a72c;
+}
+
+.card-header h2 {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.card-header p {
+    font-size: 12px;
+    margin-top: 7px;
+    color: #ffffff;
+}
+
+/* 7. STUDENT PHOTO */
+
+.student-photo {
+    display: block;
+    width: 115px;
+    height: 135px;
+    object-fit: cover;
+    border: 3px solid #123b67;
+    border-radius: 5px;
+    margin: 20px auto;
+}
+
+/* 8. STUDENT INFORMATION */
+
+.student-details {
+    padding: 0 20px 15px;
+    text-align: left;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.student-details p {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 5px 0;
+}
+
+.student-details strong {
+    color: #123b67;
+}
+
+/* 9. CARD FOOTER */
+
+.card-footer {
+    background: #f1f5f9;
+    color: #475569;
+    border-top: 2px solid #d4a72c;
+    padding: 12px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+/* 10. DOWNLOAD BUTTON */
+
+#downloadButton {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 15px auto;
+    background: #15803d;
+}
+
+#downloadButton:hover {
+    background: #166534;
+}
+
+/* 11. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 16px;
+        margin: 10px auto;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .id-card {
+        width: 100%;
+    }
+
+    .card-header h2 {
+        font-size: 16px;
+    }
+
+    .student-details {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>BiT BSc Students ID Maker</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Website Heading -->
+        <h1>BiT BSc Students ID Maker</h1>
+
+        <p class="subtitle">
+            Create your student ID card preview
+        </p>
+
+        <!-- Student Information Form -->
+        <form id="studentForm">
+
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="studentId">Student ID Number</label>
+                <input
+                    type="text"
+                    id="studentId"
+                    placeholder="Enter your student ID"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="department">Department</label>
+                <input
+                    type="text"
+                    id="department"
+                    placeholder="Enter your department"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="year">Academic Year</label>
+                <input
+                    type="text"
+                    id="year"
+                    placeholder="Example: 2026/2027"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="photo">Upload Student Photo</label>
+                <input
+                    type="file"
+                    id="photo"
+                    accept="image/*"
+                    required>
+            </div>
+
+            <button type="submit">
+                Generate ID Card
+            </button>
+
+        </form>
+
+        <!-- Generated ID Card -->
+        <div class="id-card" id="idCard">
+
+            <div class="card-header">
+                <h2>Bahir Dar Institute of Technology</h2>
+                <p>BSc Student ID Card Preview</p>
+            </div>
+
+            <img
+                src=""
+                alt="Student Photo"
+                class="student-photo"
+                id="previewPhoto"
+                hidden>
+
+            <div class="student-details">
+
+                <p>
+                    <strong>Full Name:</strong>
+                    <span id="previewName">Your Name</span>
+                </p>
+
+                <p>
+                    <strong>Student ID:</strong>
+                    <span id="previewId">Your ID Number</span>
+                </p>
+
+                <p>
+                    <strong>Department:</strong>
+                    <span id="previewDepartment">Your Department</span>
+                </p>
+
+                <p>
+                    <strong>Academic Year:</strong>
+                    <span id="previewYear">Your Academic Year</span>
+                </p>
+
+            </div>
+
+            <div class="card-footer">
+                UNOFFICIAL PREVIEW - NOT A VALID UNIVERSITY ID
+            </div>
+
+        </div>
+
+        <!-- Download Button -->
+        <button
+            type="button"
+            class="download-button"
+            id="downloadButton"
+            disabled>
+            Download ID Card
+        </button>
+
+    </div>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
